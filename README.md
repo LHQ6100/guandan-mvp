@@ -22,4 +22,3 @@ Netlify can use the included `netlify.toml`:
 
 - Build command: `npm run build`
 - Publish directory: `dist`
-
